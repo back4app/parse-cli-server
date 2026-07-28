@@ -13,7 +13,7 @@
   "author": "BACK4APP SERVICOS DIGITAIS LTDA",
   "license": "MIT",
   "dependencies": {
-    "body-parser": "1.15.2",
+    "body-parser": "1.20.6",
     "chokidar": "^1.7.0",
     "crypto": "^1.0.1",
     "express": "4.14.0",
